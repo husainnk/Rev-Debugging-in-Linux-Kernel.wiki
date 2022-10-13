@@ -37,7 +37,7 @@ Nivishree Palvannan
 
 For generating control flow, both traces from intel PT and context switch history need to be combined. So everyone will be working together. Within the sub-groups, we will be splitting the tasks as we progress.
 
-We are planning to have weekly meetings between each subgroup and a bi-weekly meeting with the entire group.
+We are planning to have weekly meetings between each subgroup and a bi-weekly meeting with the entire group (lol).
 
 
 References:
