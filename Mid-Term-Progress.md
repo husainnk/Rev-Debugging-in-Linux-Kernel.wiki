@@ -5,6 +5,9 @@ Setup a VM with Linux.
 
 Goals:
 Generate kernel processor trace
+
 Collect to a circular buffer
+
 Create a race condition
+
         Write a simple Linux kernel driver with a race condition.
