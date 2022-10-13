@@ -5,9 +5,9 @@ Perf is by default available in the latest Linux Kernels. Incase Perf is not ava
 The example below is for a Debian-based system, specifically Ubuntu 20.04 in this case, although there is a package list also for Fedora. We will need 4G of disk space.
 
 git is needed:
-
+```
 $ sudo apt-get install git
-
+```
 perf is in the Linux source tree so get that:
 
 $ cd
