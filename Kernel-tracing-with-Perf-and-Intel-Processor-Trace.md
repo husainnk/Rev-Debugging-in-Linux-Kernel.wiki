@@ -19,19 +19,6 @@ $ cd git
 $ git clone git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
 ```
 
-### Install XED to decode the trace dump
-```
-$ cd ~/git
-$ git clone https://github.com/intelxed/mbuild.git mbuild
-$ git clone https://github.com/intelxed/xed
-$ cd xed
-$ ./mfile.py --share
-$ ./mfile.py examples
-$ sudo ./mfile.py --prefix=/usr/local install
-$ sudo ldconfig
-$ find . -type f -name xed
-./obj/wkit/examples/obj/xed
-$ cp ./obj/wkit/examples/obj/xed /usr/local/bin
 Get the minimum tools to build it:
 ```
 $ sudo apt-get install build-essential flex bison
@@ -56,3 +43,20 @@ To use ~/bin/perf, ~/bin must be in $PATH. In Ubuntu, that is added automaticall
 $ echo $PATH /home/user/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 $ which perf /home/user/bin/perf
 ```
+
+### Install XED to decode the trace dump
+```
+$ cd ~/git
+$ git clone https://github.com/intelxed/mbuild.git mbuild
+$ git clone https://github.com/intelxed/xed
+$ cd xed
+$ ./mfile.py --share
+$ ./mfile.py examples
+$ sudo ./mfile.py --prefix=/usr/local install
+$ sudo ldconfig
+$ find . -type f -name xed
+./obj/wkit/examples/obj/xed
+$ cp ./obj/wkit/examples/obj/xed /usr/local/bin
+```
+
+
