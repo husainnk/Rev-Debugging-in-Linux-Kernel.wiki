@@ -66,6 +66,25 @@ $ find . -type f -name xed
 $ cp ./obj/wkit/examples/obj/xed /usr/local/bin
 ```
 
+### Some sample PT tracing commands 
+
+Trace program:
+```
+perf record -e intel_pt// program
+```
+Trace the whole system for 1 second
+```
+perf record -e intel_pt// -a sleep 1
+```
+Trace CPU 0 for 1 second
+```
+perf record -C 0 -e intel_pt// -a sleep 1
+```
+Trace already running the program.
+```
+perf record --pid $(pidof program) -e intel_pt//
+```
+
 ### Commands to record kernel trace
 
 To record kernel trace through the system while 
