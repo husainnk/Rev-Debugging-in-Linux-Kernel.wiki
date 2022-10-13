@@ -1,5 +1,12 @@
 # Getting set up
 
+### Check if Intel PT is supported
+
+Check if PT is supported in your system with the below command.
+```
+$ ls /sys/devices/intel_pt/format
+```
+
 ### Installing Perf
 
 
@@ -58,5 +65,9 @@ $ find . -type f -name xed
 ./obj/wkit/examples/obj/xed
 $ cp ./obj/wkit/examples/obj/xed /usr/local/bin
 ```
+
+### Commands to record kernel trace
+
+To record kernel trace through the system while 
 
 
