@@ -1,7 +1,12 @@
+
+Feedback in class:
 → Select a simple error to debug
 
 → Stick to single process / core
 
+
+
+Canvas Feedback:
 - This project sounds very ambitious and the proposal needs to be a bit more detailed for me to really understand what you are going to be building and measuring.
     
     ***Building: Reverse debuging infra - Reading Intel-PT using perf, context switch analysis. control flow generation.***
