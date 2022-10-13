@@ -1,6 +1,9 @@
 # Getting set up
 
-Perf is by default available in the latest Linux Kernels. Incase Perf is not available, follow the below steps to install perf.
+### Installing Perf
+
+
+Perf is by default available in the latest Linux Kernels. In case Perf is not available, follow the below steps to install perf.
 
 The example below is for a Debian-based system, specifically Ubuntu 20.04 in this case, although there is a package list also for Fedora. We will need 4G of disk space.
 
@@ -15,6 +18,20 @@ $ mkdir git
 $ cd git
 $ git clone git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
 ```
+
+### Install XED to decode the trace dump
+```
+$ cd ~/git
+$ git clone https://github.com/intelxed/mbuild.git mbuild
+$ git clone https://github.com/intelxed/xed
+$ cd xed
+$ ./mfile.py --share
+$ ./mfile.py examples
+$ sudo ./mfile.py --prefix=/usr/local install
+$ sudo ldconfig
+$ find . -type f -name xed
+./obj/wkit/examples/obj/xed
+$ cp ./obj/wkit/examples/obj/xed /usr/local/bin
 Get the minimum tools to build it:
 ```
 $ sudo apt-get install build-essential flex bison
