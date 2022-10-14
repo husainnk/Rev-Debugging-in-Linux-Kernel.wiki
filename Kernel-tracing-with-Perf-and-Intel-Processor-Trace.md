@@ -99,8 +99,12 @@ sudo perf record -a --kcore -e intel_pt//k --pid <PID>
 sudo perf script --insn-trace --xed -C0 -F-dso,-comm,-tid,+flags,+ipc
 ```
 
-We are planning to use the above commands to collect trace for the specific threads we want to debug. 
+Sample trace output for ksoftirqd/0:
+
 ![image](https://user-images.githubusercontent.com/65296554/195739194-ace37ee0-df74-494f-b2f3-e1f11def9649.png)
+
+We are planning to use the above commands to collect trace for the specific threads we want to debug. 
+
 
 
 ## Reference
