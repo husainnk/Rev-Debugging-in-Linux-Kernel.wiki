@@ -87,7 +87,12 @@ perf record --pid $(pidof program) -e intel_pt//
 
 ### Commands to record kernel trace
 
-To record kernel trace for a kthread
+Get the PID of the kernel thread which has to be traced(Eg:ksoftirqd/0)
+'''
+ps -aux
+'''
+
+Command to record the trace and decode the trace
 ```
 sudo perf record -a --kcore -e intel_pt//k --pid <PID>
 
