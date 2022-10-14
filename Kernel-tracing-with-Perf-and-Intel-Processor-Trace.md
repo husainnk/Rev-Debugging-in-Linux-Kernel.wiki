@@ -100,8 +100,10 @@ sudo perf script --insn-trace --xed -C0 -F-dso,-comm,-tid,+flags,+ipc
 ```
 
 We are planning to use the above commands to collect trace for the specific threads we want to debug. 
+![image](https://user-images.githubusercontent.com/65296554/195739194-ace37ee0-df74-494f-b2f3-e1f11def9649.png)
 
 
 ## Reference
 https://halobates.de/blog/p/410 
+
 https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace
