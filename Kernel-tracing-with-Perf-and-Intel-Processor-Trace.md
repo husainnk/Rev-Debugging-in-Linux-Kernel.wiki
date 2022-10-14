@@ -4,7 +4,7 @@
 
 Check if PT is supported in your system with the below command.
 ```
-$ ls /sys/devices/intel_pt/format
+ls /sys/devices/intel_pt/format
 ```
 
 ### Installing Perf
@@ -16,7 +16,7 @@ The example below is for a Debian-based system, specifically Ubuntu 20.04 in thi
 
 git is needed:
 ```
-$ sudo apt-get install git
+sudo apt-get install git
 ```
 perf is in the Linux source tree so get that:
 ```
@@ -28,11 +28,11 @@ $ git clone git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
 
 Get the minimum tools to build it:
 ```
-$ sudo apt-get install build-essential flex bison
+sudo apt-get install build-essential flex bison
 ```
 It should be possible to build perf at this stage but it will be missing essential features. Add some more development libraries:
 ```
-$ sudo apt-get install libelf-dev libnewt-dev libdw-dev libaudit-dev libiberty-dev libunwind-dev libcap-dev libzstd-dev libnuma-dev libssl-dev python3-dev python3-setuptools binutils-dev gcc-multilib liblzma-dev
+sudo apt-get install libelf-dev libnewt-dev libdw-dev libaudit-dev libiberty-dev libunwind-dev libcap-dev libzstd-dev libnuma-dev libssl-dev python3-dev python3-setuptools binutils-dev gcc-multilib liblzma-dev
 ```
 Note, with v5.19 and earlier, python3-distutils was used instead of python3-setuptools, but that was changed in [this commit](http://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ee87a0841aa538ab7ad49cf5679ac5ea2682c909).
 
@@ -87,6 +87,10 @@ perf record --pid $(pidof program) -e intel_pt//
 
 ### Commands to record kernel trace
 
-To record kernel trace through the system while 
+To record kernel trace for a kthread
+```
+sudo perf record -a --kcore -e intel_pt//k --pid <PID>
 
-
+sudo perf script --insn-trace --xed -C0 -F-dso,-comm,-tid,+flags,+ipc
+```
+We are planning to use the above commands to collect trace for the specific threads we want to debug. 
