@@ -98,4 +98,10 @@ sudo perf record -a --kcore -e intel_pt//k --pid <PID>
 
 sudo perf script --insn-trace --xed -C0 -F-dso,-comm,-tid,+flags,+ipc
 ```
+
 We are planning to use the above commands to collect trace for the specific threads we want to debug. 
+
+
+## Reference
+https://halobates.de/blog/p/410 
+https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace
